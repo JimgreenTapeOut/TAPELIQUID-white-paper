@@ -30,6 +30,7 @@
 | TAPE 池手续费 | 0x823b9F6A93Ac44Ce5A469823A336c15b6117054D |
 | TAPE | 0x8f2d517D3d62019CD8D7F08ae178Be05BBb6EBE3 |
 | 挖矿 | 0x60b1b7cae1bbd0e84ac3e1e43f933712f3ab67e8 |
+| 代币源码 | [TapeMine.sol](https://github.com/JimgreenTapeOut/TapeOut-TAPELIQUID/blob/main/contracts/TapeMine.sol)、[TapeBsc.sol](https://github.com/JimgreenTapeOut/TapeOut-TAPELIQUID/blob/main/contracts/TapeBsc.sol)。X Layer 只由矿工铸造。BSC 只由桥消息铸造 |
 | TAPE 池 | 0x58eaD5b41Cfd3627791D439402dd65571c286484 |
 | X Layer TAPE 桥 | 0x9f37862919AD4518c1ab8aC7a05679Ced2f2cE65 |
 | BSC TAPE | 0x0870792f4eab9973a2C22f47e8aA599121564bC7 |
